@@ -23,7 +23,7 @@ This project displays a student profile with personal information, profile pictu
 ## Project Structure
 
 ```text
-student-profile-card/
+
 ├── index.html
 ├── najir-profile.png
 └── README.md
